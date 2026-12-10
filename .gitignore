@@ -1,0 +1,24 @@
+# Build output
+/build/
+/build-*/
+/out/
+cmake-build-*/
+CMakeUserPresets.json
+compile_commands.json
+
+# Data written by local runs
+/data/
+*.log
+
+# Editors and IDEs
+.vs/
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Task material for code-review sessions (kept local, not published)
+/bugs.csv
+/taiga-description.txt
+/repros/
